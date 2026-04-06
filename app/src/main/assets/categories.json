@@ -1,0 +1,117 @@
+﻿
+[
+  {
+    "id": "1",
+    "image": "science",
+    "categoryName": "Science",
+    "time": 50,
+    "questions": [
+      { "question": "What is the chemical symbol for water?", "options": ["H2O", "O2", "CO2", "N2"], "answer": "H2O" },
+      { "question": "What is the largest planet in our solar system?", "options": ["Earth", "Mars", "Jupiter", "Saturn"], "answer": "Jupiter" },
+      { "question": "What is the powerhouse of the cell?", "options": ["Nucleus", "Ribosome", "Mitochondria", "Chloroplast"], "answer": "Mitochondria" },
+      { "question": "What is the speed of light?", "options": ["300,000 km/s", "150,000 km/s", "500,000 km/s", "100,000 km/s"], "answer": "300,000 km/s" },
+      { "question": "Which of these is a noble gas?", "options": ["Oxygen", "Nitrogen", "Neon", "Carbon"], "answer": "Neon" },
+      { "question": "What is the hardest natural substance on Earth?", "options": ["Gold", "Iron", "Diamond", "Quartz"], "answer": "Diamond" },
+      { "question": "What is the main component of the sun?", "options": ["Oxygen", "Hydrogen", "Helium", "Carbon"], "answer": "Hydrogen" },
+      { "question": "How many bones are in the adult human body?", "options": ["206", "201", "212", "209"], "answer": "206" },
+      { "question": "What is the most abundant gas in Earth's atmosphere?", "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Argon"], "answer": "Nitrogen" },
+      { "question": "What is the process by which plants make their own food?", "options": ["Respiration", "Photosynthesis", "Transpiration", "Germination"], "answer": "Photosynthesis" },
+      { "question": "Which planet is known as the Red Planet?", "options": ["Venus", "Mars", "Jupiter", "Saturn"], "answer": "Mars" },
+      { "question": "What is the chemical formula for table salt?", "options": ["NaCl", "KCl", "CaCl2", "MgCl2"], "answer": "NaCl" },
+      { "question": "What part of the plant is responsible for absorbing water and nutrients?", "options": ["Leaf", "Stem", "Root", "Flower"], "answer": "Root" },
+      { "question": "What is the largest mammal in the world?", "options": ["Elephant", "Blue Whale", "Giraffe", "Hippopotamus"], "answer": "Blue Whale" },
+      { "question": "What is the unit of electrical resistance?", "options": ["Watt", "Volt", "Ampere", "Ohm"], "answer": "Ohm" },
+      { "question": "What is the name of the galaxy we live in?", "options": ["Andromeda", "Triangulum", "Milky Way", "Pinwheel"], "answer": "Milky Way" },
+      { "question": "What is the boiling point of water at sea level?", "options": ["100°C", "90°C", "110°C", "120°C"], "answer": "100°C" },
+      { "question": "Which of these is not a state of matter?", "options": ["Solid", "Liquid", "Gas", "Energy"], "answer": "Energy" },
+      { "question": "What is the smallest unit of a chemical element?", "options": ["Molecule", "Atom", "Proton", "Electron"], "answer": "Atom" },
+      { "question": "What is the study of earthquakes called?", "options": ["Seismology", "Volcanology", "Geology", "Meteorology"], "answer": "Seismology" }
+    ]
+  },
+  {
+    "id": "2",
+    "image": "history",
+    "categoryName": "History",
+    "time": 50,
+    "questions": [
+      { "question": "Who was the first president of the United States?", "options": ["Abraham Lincoln", "George Washington", "Thomas Jefferson", "John Adams"], "answer": "George Washington" },
+      { "question": "In what year did World War II end?", "options": ["1942", "1945", "1950", "1939"], "answer": "1945" },
+      { "question": "Who was the first man to walk on the moon?", "options": ["Buzz Aldrin", "Neil Armstrong", "Michael Collins", "Yuri Gagarin"], "answer": "Neil Armstrong" },
+      { "question": "What was the name of the ship that carried the Pilgrims to America?", "options": ["Santa Maria", "Mayflower", "Discovery", "Susan Constant"], "answer": "Mayflower" },
+      { "question": "Who wrote the Declaration of Independence?", "options": ["George Washington", "Benjamin Franklin", "Thomas Jefferson", "John Hancock"], "answer": "Thomas Jefferson" },
+      { "question": "Who was the queen of ancient Egypt?", "options": ["Nefertiti", "Cleopatra", "Hatshepsut", "Ankhesenamun"], "answer": "Cleopatra" },
+      { "question": "Which empire was ruled by Genghis Khan?", "options": ["Roman Empire", "Ottoman Empire", "Mongol Empire", "British Empire"], "answer": "Mongol Empire" },
+      { "question": "Who was the first female Prime Minister of the United Kingdom?", "options": ["Theresa May", "Margaret Thatcher", "Angela Merkel", "Indira Gandhi"], "answer": "Margaret Thatcher" },
+      { "question": "In which city was the first modern Olympic Games held?", "options": ["Paris", "London", "Athens", "Rome"], "answer": "Athens" },
+      { "question": "Who was the leader of the Soviet Union during the Cuban Missile Crisis?", "options": ["Joseph Stalin", "Nikita Khrushchev", "Mikhail Gorbachev", "Vladimir Lenin"], "answer": "Nikita Khrushchev" },
+      { "question": "Which war was fought between the North and the South in the United States?", "options": ["Revolutionary War", "World War I", "Civil War", "World War II"], "answer": "Civil War" },
+      { "question": "Who was the famous nurse who served in the Crimean War?", "options": ["Clara Barton", "Florence Nightingale", "Mary Seacole", "Edith Cavell"], "answer": "Florence Nightingale" },
+      { "question": "What was the name of the first successful English colony in North America?", "options": ["Roanoke", "Jamestown", "Plymouth", "New Amsterdam"], "answer": "Jamestown" },
+      { "question": "Who was the first Emperor of Rome?", "options": ["Julius Caesar", "Augustus", "Nero", "Constantine"], "answer": "Augustus" },
+      { "question": "What was the name of the period of great intellectual and artistic creativity in Europe?", "options": ["The Middle Ages", "The Renaissance", "The Enlightenment", "The Industrial Revolution"], "answer": "The Renaissance" },
+      { "question": "Who was the leader of the Nazi Party in Germany?", "options": ["Benito Mussolini", "Adolf Hitler", "Joseph Stalin", "Winston Churchill"], "answer": "Adolf Hitler" },
+      { "question": "Which country was the first to land a man on the moon?", "options": ["United States", "Soviet Union", "China", "United Kingdom"], "answer": "United States" },
+      { "question": "Who was the first woman to fly solo across the Atlantic Ocean?", "options": ["Bessie Coleman", "Amelia Earhart", "Harriet Quimby", "Jacqueline Cochran"], "answer": "Amelia Earhart" },
+      { "question": "What was the name of the wall that divided East and West Berlin?", "options": ["The Great Wall", "The Berlin Wall", "Hadrian's Wall", "The Western Wall"], "answer": "The Berlin Wall" },
+      { "question": "Who was the longest-reigning monarch in British history?", "options": ["Queen Victoria", "Queen Elizabeth I", "Queen Elizabeth II", "King George III"], "answer": "Queen Elizabeth II" }
+    ]
+  },
+  {
+    "id": "3",
+    "image": "computer",
+    "categoryName": "Computer Science",
+    "time": 50,
+    "questions": [
+      { "question": "What does CPU stand for?", "options": ["Central Processing Unit", "Computer Personal Unit", "Central Power Unit", "Computer Processing Unit"], "answer": "Central Processing Unit" },
+      { "question": "What is the name of the first electronic computer?", "options": ["ENIAC", "UNIVAC", "COLOSSUS", "EDVAC"], "answer": "ENIAC" },
+      { "question": "Which of these is a programming language?", "options": ["HTML", "CSS", "Python", "XML"], "answer": "Python" },
+      { "question": "What does 'GUI' stand for?", "options": ["Graphical User Interface", "General User Interface", "Graphical Utility Interface", "General Utility Interface"], "answer": "Graphical User Interface" },
+      { "question": "What is the name of the founder of Microsoft?", "options": ["Steve Jobs", "Bill Gates", "Larry Page", "Mark Zuckerberg"], "answer": "Bill Gates" },
+      { "question": "What is the most popular operating system for personal computers?", "options": ["macOS", "Linux", "Windows", "Chrome OS"], "answer": "Windows" },
+      { "question": "What is the name of the first web browser?", "options": ["Netscape Navigator", "Internet Explorer", "Mosaic", "WorldWideWeb"], "answer": "WorldWideWeb" },
+      { "question": "What does 'URL' stand for?", "options": ["Uniform Resource Locator", "Universal Resource Locator", "Uniform Resource Link", "Universal Resource Link"], "answer": "Uniform Resource Locator" },
+      { "question": "What is the name of the first personal computer?", "options": ["Apple I", "IBM PC", "Kenbak-1", "Altair 8800"], "answer": "Kenbak-1" },
+      { "question": "What does 'RAM' stand for?", "options": ["Random Access Memory", "Read Access Memory", "Rapid Access Memory", "Real-time Access Memory"], "answer": "Random Access Memory" },
+      { "question": "What is the name of the creator of the Linux operating system?", "options": ["Richard Stallman", "Linus Torvalds", "Steve Wozniak", "Tim Berners-Lee"], "answer": "Linus Torvalds" },
+      { "question": "What is the name of the first programming language?", "options": ["Fortran", "COBOL", "Lisp", "Plankalkül"], "answer": "Plankalkül" },
+      { "question": "What is the name of the first computer virus?", "options": ["ILOVEYOU", "Creeper", "Melissa", "Slammer"], "answer": "Creeper" },
+      { "question": "What does 'HTTP' stand for?", "options": ["Hypertext Transfer Protocol", "Hypertext Transmission Protocol", "Hypertext Transfer Process", "Hypertext Transmission Process"], "answer": "Hypertext Transfer Protocol" },
+      { "question": "What is the name of the first search engine?", "options": ["Google", "Yahoo", "Archie", "AltaVista"], "answer": "Archie" },
+      { "question": "What is the name of the first video game?", "options": ["Pong", "Space Invaders", "Pac-Man", "Tennis for Two"], "answer": "Tennis for Two" },
+      { "question": "What does 'DNS' stand for?", "options": ["Domain Name System", "Domain Name Service", "Dynamic Name System", "Dynamic Name Service"], "answer": "Domain Name System" },
+      { "question": "What is the name of the first social media platform?", "options": ["Facebook", "MySpace", "Six Degrees", "Friendster"], "answer": "Six Degrees" },
+      { "question": "What is the name of the first object-oriented programming language?", "options": ["Java", "C++", "Smalltalk", "Simula"], "answer": "Simula" },
+      { "question": "What is the name of the first microprocessor?", "options": ["Intel 4004", "Intel 8086", "Zilog Z80", "Motorola 68000"], "answer": "Intel 4004" }
+    ]
+  },
+  {
+    "id": "4",
+    "image": "mathematician",
+    "categoryName": "Mathematics",
+    "time": 50,
+    "questions": [
+      { "question": "What is the value of Pi?", "options": ["3.14", "3.141", "3.1415", "3.14159"], "answer": "3.14159" },
+      { "question": "What is the square root of 64?", "options": ["6", "7", "8", "9"], "answer": "8" },
+      { "question": "What is the next prime number after 7?", "options": ["9", "10", "11", "12"], "answer": "11" },
+      { "question": "What is the formula for the area of a circle?", "options": ["πr²", "2πr", "πd", "2πd"], "answer": "πr²" },
+      { "question": "What is the sum of the angles in a triangle?", "options": ["90°", "180°", "270°", "360°"], "answer": "180°" },
+      { "question": "What is the Pythagorean theorem?", "options": ["a² + b² = c²", "a + b = c", "a² - b² = c²", "a - b = c"], "answer": "a² + b² = c²" },
+      { "question": "What is the value of 0!?", "options": ["0", "1", "undefined", "infinity"], "answer": "1" },
+      { "question": "What is the most famous unsolved problem in mathematics?", "options": ["The Riemann Hypothesis", "The Collatz Conjecture", "The Goldbach Conjecture", "The Twin Prime Conjecture"], "answer": "The Riemann Hypothesis" },
+      { "question": "Who is known as the 'father of geometry'?", "options": ["Pythagoras", "Euclid", "Archimedes", "Thales"], "answer": "Euclid" },
+      { "question": "What is the name of the number system we use today?", "options": ["Roman numerals", "Babylonian numerals", "Hindu-Arabic numerals", "Egyptian numerals"], "answer": "Hindu-Arabic numerals" },
+      { "question": "What is the name of the branch of mathematics that deals with the study of shapes, sizes, and positions of figures?", "options": ["Algebra", "Calculus", "Geometry", "Trigonometry"], "answer": "Geometry" },
+      { "question": "What is the name of the branch of mathematics that deals with the study of numbers, quantities, and their relationships?", "options": ["Algebra", "Calcul.us", "Geometry", "Trigonometry"], "answer": "Algebra" },
+      { "question": "What is the name of the branch of mathematics that deals with the study of change?", "options": ["Algebra", "Calculus", "Geometry", "Trigonometry"], "answer": "Calculus" },
+      { "question": "What is the name of the branch of mathematics that deals with the study of triangles and the relationships between their sides and angles?", "options": ["Algebra", "Calculus", "Geometry", "Trigonometry"], "answer": "Trigonometry" },
+      { "question": "What is the name of the sequence of numbers in which each number is the sum of the two preceding ones?", "options": ["The Fibonacci sequence", "The Lucas sequence", "The Pell sequence", "The Jacobsthal sequence"], "answer": "The Fibonacci sequence" },
+      { "question": "What is the name of the number that is equal to the ratio of the circumference of a circle to its diameter?", "options": ["Pi", "e", "Phi", "Tau"], "answer": "Pi" },
+      { "question": "What is the name of the number that is the base of the natural logarithm?", "options": ["Pi", "e", "Phi", "Tau"], "answer": "e" },
+      { "question": "What is the name of the number that is known as the 'golden ratio'?", "options": ["Pi", "e", "Phi", "Tau"], "answer": "Phi" },
+      { "question": "What is the name of the number that is equal to 2π?", "options": ["Pi", "e", "Phi", "Tau"], "answer": "Tau" },
+      { "question": "What is the name of the paradox that shows that a set can be both finite and infinite at the same time?", "options": ["Zeno's paradox", "The liar paradox", "The barber paradox", "Russell's paradox"], "answer": "Russell's paradox" }
+    ]
+  }
+
+]
+

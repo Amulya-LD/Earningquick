@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:title="Home"
+        android:id="@+id/action_home"
+        android:icon="@mipmap/home" />
+    <item
+        android:title="Spin"
+        android:id="@+id/action_spin"
+        android:icon="@mipmap/spin1_foreground"
+        />
+    <item
+        android:title="History"
+        android:id="@+id/action_history"
+        android:icon="@mipmap/history"
+        />
+    <item
+        android:title="Profile"
+        android:id="@+id/action_profile"
+        android:icon="@mipmap/profile"
+        />
+</menu>

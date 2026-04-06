@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "404543560416",
+    "project_id": "earning-quick",
+    "storage_bucket": "earning-quick.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:404543560416:android:71f31cfb52397477a68e85",
+        "android_client_info": {
+          "package_name": "com.example.earningquick"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBE4vufG14DytdCxUfZfA0W_YL7PcQQqGc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
